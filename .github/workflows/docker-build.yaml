@@ -25,7 +25,7 @@ jobs:
           - { php: '8.3', ubuntu: 'jammy' }
           - { php: '8.4', ubuntu: 'noble' }
           - { php: '8.5', ubuntu: 'noble' }
-          - { php: '8.6', ubuntu: 'noble' }
+          - { php: '8.6', ubuntu: 'resolute' }
 
     steps:
       - name: Checkout
